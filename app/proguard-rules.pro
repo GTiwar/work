@@ -1,0 +1,2 @@
+-keep class org.pytorch.** { *; }
+-keep class com.example.asrvalidation.** { *; }

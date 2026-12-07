@@ -1,0 +1,11 @@
+{
+  "sample_rate": 16000,
+  "blank_id": 0,
+  "total_stride": 320,
+  "receptive_field_samples": 11920,
+  "context_samples": 11600,
+  "stem_kernel": 400,
+  "stem_stride": 160,
+  "input": "mono float32 waveform, 16000 Hz by default",
+  "output": "[1, T', V] log probabilities; T' = ceil(T / total_stride)"
+}

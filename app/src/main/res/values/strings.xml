@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">ASR 算法验证</string>
+    <string name="status_idle">状态：等待模型加载</string>
+    <string name="status_loading">状态：正在加载模型…</string>
+    <string name="status_ready">状态：模型已就绪，可以开始识别</string>
+    <string name="status_recording">状态：正在录音并识别…</string>
+    <string name="status_stopped">状态：已停止</string>
+    <string name="permission_required">需要授予录音权限才能验证识别效果</string>
+    <string name="start">开始识别</string>
+    <string name="stop">停止识别</string>
+    <string name="clear">清空文本</string>
+    <string name="result_hint">识别结果会实时显示在这里</string>
+    <string name="debug_initial">调试信息：等待中</string>
+    <string name="model_missing">未找到模型文件。请将 model.ptl、model.vocab.json、model.meta.json 放入 app/src/main/assets/ 后重新构建。</string>
+</resources>

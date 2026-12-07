@@ -1,0 +1,9 @@
+请把以下三个文件复制本目录，然后重新构建 APK：
+
+1. model.ptl
+2. model.vocab.json
+3. model.meta.json
+
+生成方式见 Python 项目中的：
+
+python -m asr_cnn.export --checkpoint runs/asr_cnn/best.pt --output model.ptl
